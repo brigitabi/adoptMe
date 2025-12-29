@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider} from '@tanstack/react-query';
 import AdoptedPetContext from './AdoptedPetContex';
 import SearchParams from './SearchParams';
 import Details from './Details';
+import ChristmasButton from './ChristmasButton';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -23,6 +24,7 @@ const App = () => {
         <AdoptedPetContext.Provider value={adoptedPet}>
       <header>
       <Link to="/">Adopt Me!</Link>
+      <ChristmasButton />
       </header>
       <Routes>
         <Route path="/details/:id" element={<Details />} />
